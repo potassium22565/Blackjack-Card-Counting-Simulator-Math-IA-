@@ -73,15 +73,3 @@ The same seed reproduces the same run. Both strategies get the same shuffles for
 | `actions` | decisions for each hand (empty when a blackjack ends the round) |
 | `insurance` | whether insurance was taken |
 | `result` | net units for the round, including insurance |
-
-## Original version
-
-`data/original/` holds the output of the 2025 code. Do not compare it directly with the results above. That code:
-
-- divided the running count by 6 instead of by the decks remaining
-- logged the count after each hand, not before it
-- never counted the hole card when a hand ended on a blackjack
-- scored the first hand of split aces 10 points low
-- hit a pair of 4s against a 6 until it busted
-- hit some soft 19s where the deviation is to double
-- shared the soft-ace counter between split hands
